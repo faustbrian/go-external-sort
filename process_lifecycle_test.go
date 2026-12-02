@@ -143,7 +143,7 @@ func TestFactoryOverridesARestrictiveUmaskForUsableOwnerOnlyStorage(t *testing.T
 		t.Skip("umask semantics require Unix")
 	}
 
-	command := exec.Command(os.Args[0], "-test.run=^TestProcessLifecycleHelper$")
+	command := exec.CommandContext(t.Context(), os.Args[0], "-test.run=^TestProcessLifecycleHelper$")
 	command.Env = append(
 		os.Environ(),
 		processHelperEnvironment+"=umask",
@@ -157,7 +157,7 @@ func TestFactoryOverridesARestrictiveUmaskForUsableOwnerOnlyStorage(t *testing.T
 func startProcessHelper(t *testing.T, parent string, mode string) *exec.Cmd {
 	t.Helper()
 
-	command := exec.Command(os.Args[0], "-test.run=^TestProcessLifecycleHelper$")
+	command := exec.CommandContext(t.Context(), os.Args[0], "-test.run=^TestProcessLifecycleHelper$")
 	command.Env = append(
 		os.Environ(),
 		processHelperEnvironment+"="+mode,
