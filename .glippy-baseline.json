@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "resource-not-closed",
+      "path": "store_contract_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "81385169588b89ab1fc540445887400ae1fe177703dc114581cb9d65de7c32bc",
+      "count": 1
+    }
+  ]
+}
