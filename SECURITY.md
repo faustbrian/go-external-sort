@@ -8,6 +8,9 @@ must not contain production keys, records, paths, or customer data.
 The versioned [threat model](docs/threat-model.md) maps attacker-controlled
 inputs, existing boundary coverage, and caller-owned residual risks.
 
+Maintainers assess severity, coordinate a fix and publish a GitHub security
+advisory for confirmed vulnerabilities.
+
 ## Security properties
 
 Temporary records are encrypted independently with AES-256-GCM. Each nonce
