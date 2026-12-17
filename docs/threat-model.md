@@ -27,10 +27,8 @@ record/chunk/population limits, context, and output callback.
 The parent and process must be protected from hostile writers;
 owner-only permission bits do not authenticate an application tenant.
 
-Owned consumers are the executable example and package tests. The only direct
-sibling source consumer found is the blank import in
-`go-library-tools/release/compatibility-consumer/consumer_test.go`, pinned to
-v1.0.0. No runtime reverse consumer was found in that inventory. External
+Owned consumers are the executable example and package tests. No runtime
+reverse consumer is known. External
 applications own their admission, key management, publication, and cleanup
 policies.
 

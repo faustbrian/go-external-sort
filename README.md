@@ -2,9 +2,6 @@
 
 [![CI](https://github.com/faustbrian/go-external-sort/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/faustbrian/go-external-sort/actions/workflows/ci.yml)
 [![CodeQL](https://img.shields.io/badge/CodeQL-required-blue)](https://github.com/faustbrian/go-external-sort/actions/workflows/ci.yml)
-[![Coverage](https://img.shields.io/badge/coverage-risk_selected-blue)](CONTRIBUTING.md#verification)
-[![Mutation](https://img.shields.io/badge/mutation-optional_local%2Fselected_scheduled-blue)](CONTRIBUTING.md#verification)
-[![Documentation](https://img.shields.io/badge/docs-checked_in_CI-blue)](docs/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-external-sort.svg)](https://pkg.go.dev/github.com/faustbrian/go-external-sort)
 [![Release](https://img.shields.io/github/v/release/faustbrian/go-external-sort?sort=semver)](https://github.com/faustbrian/go-external-sort/releases)
 [![Go](https://img.shields.io/badge/go-1.27.0-00ADD8?logo=go)](https://go.dev/)
@@ -79,10 +76,6 @@ directories.
 
 ## Documentation
 
-For shared package selection, ownership, and lifecycle guidance, see the
-versioned [Golib ecosystem index](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/README.md)
-and its [Integration and data movement family](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/design-language.md#package-families-and-selection).
-
 - [API and lifecycle](docs/api.md)
 - [Architecture and file format](docs/architecture.md)
 - [Adoption and migration](docs/adoption.md)
@@ -98,12 +91,8 @@ and its [Integration and data movement family](https://github.com/faustbrian/go-
 ## Development
 
 Use Go 1.27.2 for development; the public minimum remains Go 1.27.0.
-Ordinary `go test ./...` works in a standalone checkout. `make check` and
-`make ci` use bounded local checks with the public pinned verifier and a focused
-race selection for lifecycle exclusion, cancellation and reader cleanup.
-`make check-full` retains online specification checks and full configured
-assurance. See [CONTRIBUTING.md](CONTRIBUTING.md#verification) for focused
-two-second fuzzing, optional root-package mutation and selected release checks.
+Run `scripts/check.sh` for the same checks CI runs. See
+[CONTRIBUTING.md](CONTRIBUTING.md#verification) for details.
 
 ## License
 
@@ -112,8 +101,3 @@ MIT. See [LICENSE](LICENSE).
 ## Documentation navigation
 
 [Complete documentation map](docs/README.md#complete-documentation-map) · [Current source package map](docs/package-map.md)
-
-Use the [versioned ecosystem entry](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/README.md) for package
-selection. The [frozen compatibility cohort](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/compatibility-sets.md)
-is separate from current package releases and unpublished source changes.
-Adopting them does not silently update that cohort.

@@ -1,6 +1,6 @@
 # Documentation
 
-[Repository entry](../README.md) · [Versioned ecosystem](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/README.md)
+[Repository entry](../README.md)
 
 ## Getting started
 
@@ -38,5 +38,4 @@
 - [Operations and Kubernetes](operations.md) — `docs/operations.md`
 - [Package map](package-map.md) — `docs/package-map.md`
 - [Performance](performance.md) — `docs/performance.md`
-- [Source documentation audit](source-documentation-audit.md) — `docs/source-documentation-audit.md`
 - [Threat model: go-external-sort](threat-model.md) — `docs/threat-model.md`
